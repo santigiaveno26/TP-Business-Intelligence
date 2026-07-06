@@ -1,0 +1,14 @@
+﻿<?xml version="1.0"?>
+<DTS:ConnectionManager xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:ObjectName="Conexion_Ventas.alumno"
+  DTS:DTSID="{C90C064C-F14C-4417-99BF-BE77FE747B70}"
+  DTS:CreationName="ADO.NET:System.Data.Odbc.OdbcConnection, System.Data, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+  <DTS:ObjectData>
+    <DTS:ConnectionManager
+      DTS:ConnectionString="uid=alumno;Dsn=Conexion_Ventas;">
+      <DTS:Password
+        DTS:Name="pwd"
+        Sensitive="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAecQQ5LvplUyvw4EpaGwDOgAAAAACAAAAAAAQZgAAAAEAACAAAADvW0zyKiOmwsMH6GB1t83GHOei5BN4LkGdDfibGr3jNAAAAAAOgAAAAAIAACAAAAC+RLY+FzvCtQL/QUFgkWWGEKPZGh8J+FtHXIXVoT5/P3AAAAANRdFGDLlcWxGBHtTLo0X/N5Z6j7B258Fiia17BLAWlt2ajUQIE4SzH2vqWmbnToLCqIejfX2dEC8Q97P5VRTuh/ILUJgYWagZ5vUj40NT4HlLRBslExleQGhf7ZtIx8MNkW34aZCvlzfSnpQUPOnZQAAAAA6/qxnWkac+Rq3WQBwwxDJVmx+Xa0Jsiwrc3lnJ+ODX++FFrs6Tqb/JRaB/FiIZKw6eUnX61SNIpOS3V722Tc8=</DTS:Password>
+    </DTS:ConnectionManager>
+  </DTS:ObjectData>
+</DTS:ConnectionManager>

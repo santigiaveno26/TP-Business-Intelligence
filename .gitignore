@@ -1,0 +1,15 @@
+# Visual Studio / SSIS
+.vs/
+bin/
+obj/
+*.suo
+*.user
+*.dtproj.user
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Power BI temp files
+*.pbix.bak
+~$*
